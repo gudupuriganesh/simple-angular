@@ -1,6 +1,6 @@
 
 export default {
-  basePath: 'https://gudupuriganesh.github.io/simple-angular',
+  basePath: '/simple-angular',
   supportedLocales: {
   "en-US": ""
 },
